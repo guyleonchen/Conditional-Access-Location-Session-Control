@@ -18,15 +18,11 @@ A hands-on Microsoft lab demonstrating location-based access restrictions, MFA e
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    A["User sign-in"] --> B["Entra Conditional Access"]
-    B --> C{"Location allowed?"}
-    C -->|No| D["Access blocked"]
-    C -->|Yes| E["MFA required"]
-    E --> F["Cloud application"]
-    F --> G["Reauthenticate after session limit"]
-```
+<p align="center">
+  <img src="./architecture-overview.png"
+       alt="Architecture showing location-based Conditional Access, MFA and session reauthentication controls"
+       width="1000">
+</p>
 
 ## Scenario
 
